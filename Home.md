@@ -5,3 +5,5 @@ some back up codes (in .txt form) as i know that sometimes during the download i
 a Realism Overhaul version
 a pre-launch script
 a progress launch script
+RECOMENDATIONS:
+i would recomend KOS for all because that alows this code to work without needing an extra part
