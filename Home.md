@@ -7,3 +7,4 @@ a pre-launch script
 a progress launch script
 RECOMENDATIONS:
 i would recomend KOS for all because that alows this code to work without needing an extra part
+Also may i remind you that if you download a pre-release version of the code and find an issue to put it in the Issues section otherwise i wont be able to fix it!
