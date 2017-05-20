@@ -36,6 +36,8 @@ type                          serverty             soloution
 
 balistic re-entry             9Gs                   none
 
+control failure               4                     take manual control of the spacecraft
+
 parachute failure             6                     emergancy parachute will deploy at 5Km
 
 Eparacute failure             1000                   none (this will lead to your kerbals crashing into the ground)
