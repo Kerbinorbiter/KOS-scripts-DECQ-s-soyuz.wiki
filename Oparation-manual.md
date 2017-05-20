@@ -44,4 +44,4 @@ Eparacute failure             1000                   none (this will lead to you
 
 Section 4: detecting those failures  
 the final failure listed in the launch section can be detected, if you notice that within 10 seconds of reaching orbit you need to activiate Ag 1 otherwise you will spin around and around
-
+by Eparachute i mean the emergancy parachutes
